@@ -230,6 +230,25 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 
 footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink3);}
 
+
+/* Human Space case: metrics + product shelf */
+.hs-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-4px 0 36px;}
+.hs-metric{padding:18px 16px;background:var(--cream);border:1px solid var(--line);border-radius:4px;}
+.hs-metric-num{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:400;color:var(--ink);line-height:1;}
+.hs-metric-label{font-size:11.5px;color:var(--ink3);margin-top:8px;line-height:1.5;}
+.hs-products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.hs-product{background:var(--cream);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;}
+.hs-product img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;display:block;cursor:zoom-in;border-bottom:1px solid var(--line);}
+.hs-product-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1;}
+.hs-product-type{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);}
+.hs-product-name{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--ink);line-height:1.2;}
+.hs-product-desc{font-size:12.5px;color:var(--ink2);line-height:1.65;}
+.hs-product-result{font-size:12px;color:var(--accent);line-height:1.55;}
+.hs-product .ext-links{margin-top:auto;padding-top:6px;}
+.snapshot-row{grid-template-columns:repeat(4,1fr);}
+@media(max-width:1000px){.hs-products{grid-template-columns:repeat(2,1fr);}.hs-metrics{grid-template-columns:repeat(2,1fr);}.snapshot-row{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.hs-products{grid-template-columns:1fr;}}
+
 /* Lang */
 .lang-zh [data-lang="en"]{display:none;}
 .lang-en [data-lang="zh"]{display:none;}
@@ -304,6 +323,11 @@ footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-c
     <p><span data-lang="zh">三年前回到台灣後，我選擇親自從零打造品牌與內容社群，並在這個過程中開始自主學習、實驗 AI 輔助工具，將想法快速落地成可被使用者驗證的數位體驗。</span><span data-lang="en">Three years ago I returned to Taiwan to build brands and content communities from zero — and along the way, began teaching myself to experiment with AI-assisted tools, turning ideas into digital experiences that could be tested with real users.</span></p>
   </div>
   <div class="snapshot-row">
+    <a href="#cs-humanspace" class="snapshot-card">
+      <div class="snapshot-card-period">2026/07 — <span data-lang="zh">至今</span><span data-lang="en">Present</span></div>
+      <div class="snapshot-card-name">Human Space</div>
+      <div class="snapshot-card-desc"><span data-lang="zh">用 AI 從 0→1 打造心理學互動產品與內容品牌</span><span data-lang="en">Building a psychology product and content brand from 0→1, with AI</span></div>
+    </a>
     <a href="#cs-nournow" class="snapshot-card">
       <div class="snapshot-card-period">2025/05 — <span data-lang="zh">至今</span><span data-lang="en">Present</span></div>
       <div class="snapshot-card-name">NourNow</div>
@@ -332,14 +356,20 @@ footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-c
       <div>
         <div class="case-eyebrow">2026/07 — <span data-lang="zh">至今</span><span data-lang="en">Present</span></div>
         <div class="case-name">Human Space</div>
-        <div class="case-title"><span data-lang="zh">從 0→1 探索自我覺察的數位平台</span><span data-lang="en">Building a self-awareness platform from 0→1</span></div>
-        <div class="case-sub"><span data-lang="zh">創辦人</span><span data-lang="en">Founder</span></div>
+        <div class="case-title"><span data-lang="zh">用 AI 從 0→1 打造心理學互動產品與內容品牌</span><span data-lang="en">Building a psychology product and content brand from 0→1, with AI</span></div>
+        <div class="case-sub"><span data-lang="zh">共同創辦人</span><span data-lang="en">Co-Founder</span></div>
       </div>
+    </div>
+    <div class="hs-metrics">
+      <div class="hs-metric"><div class="hs-metric-num">10K+</div><div class="hs-metric-label"><span data-lang="zh">上線一個月 IG 粉絲</span><span data-lang="en">IG followers in month one</span></div></div>
+      <div class="hs-metric"><div class="hs-metric-num">1M+</div><div class="hs-metric-label"><span data-lang="zh">上線一個月瀏覽量</span><span data-lang="en">Views in month one</span></div></div>
+      <div class="hs-metric"><div class="hs-metric-num">2×</div><div class="hs-metric-label"><span data-lang="zh">Pieces 測驗改版後每日開始人數（64→129）</span><span data-lang="en">Pieces quiz daily starts after the update (64→129)</span></div></div>
+      <div class="hs-metric"><div class="hs-metric-num">~1,000</div><div class="hs-metric-label"><span data-lang="zh">感情 36 問領取人數</span><span data-lang="en">36 Questions users</span></div></div>
     </div>
     <div class="case-steps">
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">背景</span><span data-lang="en">Context</span></div>
-        <div class="case-step-text"><span data-lang="zh">2026 年 7 月自主啟動的個人專案，希望將過去十年的品牌與內容經驗，實驗性地應用在腦神經科學與心理學主題上，測試「大人的童書」這個定位能否被更廣泛的讀者接受。</span><span data-lang="en">A self-initiated project launched in July 2025, applying a decade of brand and content experience to neuroscience and psychology topics — testing whether a "picture books for grown-ups" positioning could resonate beyond a niche wellness audience.</span></div>
+        <div class="case-step-text"><span data-lang="zh">2026 年 7 月自主啟動的個人專案，希望將過去十年的品牌與內容經驗，實驗性地應用在腦神經科學與心理學主題上，測試「大人的童書」這個定位能否被更廣泛的讀者接受。</span><span data-lang="en">A self-initiated project launched in July 2026, applying a decade of brand and content experience to neuroscience and psychology topics — testing whether a "picture books for grown-ups" positioning could resonate beyond a niche wellness audience.</span></div>
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">機會點</span><span data-lang="en">Opportunity</span></div>
@@ -347,34 +377,49 @@ footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-c
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">我的角色</span><span data-lang="en">My Role</span></div>
-        <div class="case-step-text"><span data-lang="zh">獨立創辦人——負責定位、內容方向、社群成長，並自主學習 AI 輔助開發，獨力打造三款互動小工具。</span><span data-lang="en">Independent founder — responsible for positioning, content direction and community growth, and self-taught AI-assisted development to independently build three interactive tools.</span></div>
+        <div class="case-step-text"><span data-lang="zh">共同創辦人——負責品牌定位、內容方向與社群成長，也親手做產品：自學以 Claude 輔助開發，多款心理學互動測驗與工具從設計、開發到上線都由我一手完成，不依賴技術團隊。</span><span data-lang="en">Co-Founder — responsible for positioning, content direction and community growth, and hands-on with the product: self-taught AI-assisted development with Claude to design, build and ship a series of psychology quizzes and tools end to end, without a technical team.</span></div>
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">做法</span><span data-lang="en">Approach</span></div>
-        <div class="case-step-text"><span data-lang="zh">以「大人的童書」作為核心定位，將心理學概念拆解為輕量、可互動的內容單元，並用 AI 輔助工具快速將想法原型化、發布上線，不依賴技術團隊。</span><span data-lang="en">Defined "picture books for grown-ups" as the core positioning; broke psychology concepts into lightweight, interactive content units; used AI-assisted tools to quickly prototype and publish experiments without a technical team.</span></div>
+        <div class="case-step-text"><span data-lang="zh">以「大人的童書」作為核心定位，將心理學概念拆解為輕量、可互動的內容單元：短影音動畫負責拉新、輪播圖文負責留存、互動測驗把讀者帶進自己的網站與名單。</span><span data-lang="en">Defined "picture books for grown-ups" as the core positioning and broke psychology concepts into lightweight, interactive units: animated Reels to acquire, carousels to retain, and interactive quizzes to bring readers onto our own site and mailing list.</span></div>
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">關鍵決策</span><span data-lang="en">Key Decisions</span></div>
-        <div class="case-step-text"><span data-lang="zh">選擇多個小而聚焦的互動實驗，而非一開始就打造單一大型平台，讓每個想法能獨立驗證、快速迭代。</span><span data-lang="en">Chose several small, focused interactive experiments over building one large platform upfront, so each idea could be validated and iterated independently.</span></div>
+        <div class="case-step-text"><span data-lang="zh">選擇多個小而聚焦的互動實驗，而非一開始就打造單一大型平台，讓每個想法能獨立驗證、快速迭代。商業化也照同樣邏輯：先用免費測驗收集 Email、驗證需求，再一步步走向付費產品。</span><span data-lang="en">Chose several small, focused interactive experiments over building one large platform upfront, so each idea could be validated and iterated independently. Monetization follows the same logic: free quizzes collect emails and validate demand first, then step up toward paid products.</span></div>
       </div>
       <div class="case-step">
-        <div class="case-step-label"><span data-lang="zh">執行</span><span data-lang="en">Execution</span></div>
-        <div class="case-step-text"><span data-lang="zh">上線後陸續推出三個互動實驗——感情 36 問、HSP 自我認識測驗、對話式短影音生成工具，皆在帳號成立後數週內獨立完成並發布。</span><span data-lang="en">Launched three interactive experiments in succession — a relationship question deck, an HSP self-assessment quiz, and a dialogue-to-video tool — each independently built and shipped within weeks of the account's launch.</span></div>
-        <div class="case-gallery">
-          <div class="ext-links">
-            <a href="https://human-space-hms.github.io/36-questions/" target="_blank" class="ext-link"><span data-lang="zh">感情 36 問</span><span data-lang="en">36 Questions</span></a>
-            <a href="https://human-space-hms.github.io/HSP/" target="_blank" class="ext-link"><span data-lang="zh">HSP 測驗</span><span data-lang="en">HSP Quiz</span></a>
-            <a href="https://amberbeerr.github.io/hms-dialogue-generator/" target="_blank" class="ext-link"><span data-lang="zh">影音生成工具</span><span data-lang="en">Video Generator</span></a>
-          </div>
-        </div>
+        <div class="case-step-label"><span data-lang="zh">產品</span><span data-lang="en">Products</span></div>
+        <div class="case-step-text"><div class="hs-products">
+          <div class="hs-product"><img src="hs-library.jpg" alt="Human Space Library" onclick="openLightbox(this.src)"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">網站</span><span data-lang="en">Website</span></div><div class="hs-product-name"><span data-lang="zh">Human Space Library</span><span data-lang="en">Human Space Library</span></div><div class="hs-product-desc"><span data-lang="zh">大人的心理健康圖書館：互動測驗、動畫與文章的入口，中英雙語，Email 訂閱收進 Human Space Club。</span><span data-lang="en">A mental wellness library for grown-ups: the home for quizzes, animations and articles, bilingual, with email sign-up for the Human Space Club.</span></div><div class="ext-links"><a href="https://itshumanspace.com/Library/" target="_blank" class="ext-link"><span data-lang="zh">看網站</span><span data-lang="en">Visit site</span></a></div></div></div>
+          <div class="hs-product"><img src="hs-36q.jpg" alt="36 Questions" onclick="openLightbox(this.src)"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">互動工具</span><span data-lang="en">Interactive tool</span></div><div class="hs-product-name"><span data-lang="zh">感情 36 問</span><span data-lang="en">36 Questions</span></div><div class="hs-product-desc"><span data-lang="zh">參考 Arthur Aron 的人際親密感研究，36 道漸進式提問的雙人對話練習，手機上像翻書一樣使用。</span><span data-lang="en">A two-person conversation guide of 36 progressive questions, inspired by Arthur Aron's research on interpersonal closeness, designed to flip through like a book on mobile.</span></div><div class="hs-product-result"><span data-lang="zh">近千人領取，帶動 5 萬+ 曝光、400+ 新粉絲</span><span data-lang="en">Nearly 1,000 users, 50K+ impressions, 400+ new followers</span></div><div class="ext-links"><a href="https://itshumanspace.com/36-questions/" target="_blank" class="ext-link"><span data-lang="zh">試玩</span><span data-lang="en">Try it</span></a></div></div></div>
+          <div class="hs-product"><img src="hs-hsp.jpg" alt="HSP Quiz" onclick="openLightbox(this.src)"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">心理學測驗</span><span data-lang="en">Psychology quiz</span></div><div class="hs-product-name"><span data-lang="zh">HSP 自我認識測驗</span><span data-lang="en">HSP Quiz</span></div><div class="hs-product-desc"><span data-lang="zh">15 題、6 個維度、5 種角色結果，參考感覺處理敏感度（SPS）研究，中英雙語；明確標示為自我探索，不是臨床診斷。</span><span data-lang="en">15 questions, 6 dimensions and 5 character results, inspired by sensory processing sensitivity (SPS) research; bilingual, and clearly framed as self-reflection, not diagnosis.</span></div><div class="hs-product-result"><span data-lang="zh">上線 24 小時內近百人領取</span><span data-lang="en">Nearly 100 users within 24 hours of launch</span></div><div class="ext-links"><a href="https://itshumanspace.com/HSP/" target="_blank" class="ext-link"><span data-lang="zh">中文版</span><span data-lang="en">Chinese</span></a><a href="https://itshumanspace.com/HSP-EN/" target="_blank" class="ext-link"><span data-lang="zh">英文版</span><span data-lang="en">English</span></a></div></div></div>
+          <div class="hs-product"><img src="hs-attach.jpg" alt="Attachment Style Quiz" onclick="openLightbox(this.src)"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">心理學測驗</span><span data-lang="en">Psychology quiz</span></div><div class="hs-product-name"><span data-lang="zh">親密依附關係測驗</span><span data-lang="en">Attachment Style Quiz</span></div><div class="hs-product-desc"><span data-lang="zh">16 題，參考 ECR「依附焦慮 × 依附逃避」雙軸架構，4 種類型；結果可一鍵存成 9:16 圖片分享到限動。</span><span data-lang="en">16 questions built on the ECR anxiety × avoidance model with 4 attachment types; results save as a 9:16 image to share to Stories.</span></div><div class="ext-links"><a href="https://itshumanspace.com/attachment-quiz/" target="_blank" class="ext-link"><span data-lang="zh">中文版</span><span data-lang="en">Chinese</span></a><a href="https://itshumanspace.com/attachment-quiz-EN/" target="_blank" class="ext-link"><span data-lang="zh">英文版</span><span data-lang="en">English</span></a></div></div></div>
+          <div class="hs-product"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">心理學測驗</span><span data-lang="en">Psychology quiz</span></div><div class="hs-product-name"><span data-lang="zh">Pieces 心理學小測驗</span><span data-lang="en">Pieces Quiz</span></div><div class="hs-product-desc"><span data-lang="zh">從設計、開發到上線一手完成，用 GA4 追蹤完整使用流程，依數據改版。</span><span data-lang="en">Designed, built and shipped end to end, with GA4 tracking across the whole flow and updates driven by the data.</span></div><div class="hs-product-result"><span data-lang="zh">12 月改版後每日開始人數 64→129，三天約 260 人完成；新增 Email 訂閱</span><span data-lang="en">After the December update, daily starts went from 64 to 129 and ~260 people finished in three days; added email sign-up</span></div></div></div>
+          <div class="hs-product"><div class="hs-product-body"><div class="hs-product-type"><span data-lang="zh">AI 創作工具</span><span data-lang="en">AI workflow tool</span></div><div class="hs-product-name"><span data-lang="zh">對話式短影音生成工具</span><span data-lang="en">Dialogue-to-Video Generator</span></div><div class="hs-product-desc"><span data-lang="zh">貼上對話腳本，就能產出結構化的短影音草稿，把重複的手工剪輯變成流程。屬於 AI 輔助創作流程實驗，不是完整軟體產品。</span><span data-lang="en">Paste in a dialogue script and get a structured short-video draft, turning repetitive manual editing into a workflow. An AI-assisted creative workflow experiment, not a full software product.</span></div><div class="ext-links"><a href="https://amberbeerr.github.io/hms-dialogue-generator/" target="_blank" class="ext-link"><span data-lang="zh">試玩</span><span data-lang="en">Try it</span></a></div></div></div>
+        </div></div>
+      </div>
+      <div class="case-step">
+        <div class="case-step-label"><span data-lang="zh">用 AI 打造</span><span data-lang="en">How I Build with AI</span></div>
+        <div class="case-step-text"><span data-lang="zh">以 Claude 輔助寫程式，部署在 GitHub Pages；每個測驗都用 GA4 追蹤完整使用流程。營運面以 Apps Script 每天把 GA4 數據寫進 Google Sheets，再由排程 AI 代理在 Notion 產出每週成效報告。動畫短影音也借力 AI 工具製作。原則是「Human-led. AI-enabled. Made for people.」：AI 加快製作，題目設計、用字和判斷由人負責。</span><span data-lang="en">I code with Claude (AI-assisted) and deploy on GitHub Pages, with GA4 tracking the full flow of every quiz. On the operations side, an Apps Script pipeline writes GA4 data into Google Sheets daily, and scheduled AI agents draft weekly performance reports in Notion. Animated Reels are also made with AI tools. The principle is "Human-led. AI-enabled. Made for people.": AI speeds up production, while question design, wording and judgment stay human.</span></div>
+      </div>
+      <div class="case-step">
+        <div class="case-step-label"><span data-lang="zh">數據與迭代</span><span data-lang="en">Data &amp; Iteration</span></div>
+        <div class="case-step-text"><span data-lang="zh">用數據決定下一步。分析 IG 數據後發現，Reels 的觸及與轉追蹤明顯優於輪播，感情主題互動最強，因此把 Reels 定為拉新主力。Pieces 測驗 12 月改版後，每日開始人數由 64 增至 129，三天內約 260 人完成；同時新增 Email 訂閱，開始累積自有名單。</span><span data-lang="en">Let the data decide the next step. Instagram analysis showed Reels clearly outperform carousels on reach and follow conversion, and relationship topics drive the strongest engagement, so Reels became the main acquisition channel. After the December update to the Pieces quiz, daily starts went from 64 to 129 and about 260 people finished it in three days; an email sign-up step now builds an owned audience.</span></div>
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">成果</span><span data-lang="en">Results</span></div>
-        <div class="case-step-text"><span data-lang="zh">上線一個月內粉絲突破 10,000 人、瀏覽量突破 100 萬；感情 36 問近千人領取，帶動 5 萬+ 曝光與 400+ 新粉絲；HSP 測驗上線 24 小時內近百人領取。</span><span data-lang="en">10,000+ followers and 1M+ views within the first month of launch. The 36 Questions tool was claimed by nearly 1,000 users, driving 50K+ impressions and 400+ new followers. The HSP quiz reached nearly 100 users within 24 hours of launch.</span></div>
+        <div class="case-step-text"><span data-lang="zh">上線一個月內粉絲突破 10,000 人、瀏覽量突破 100 萬；感情 36 問近千人領取，帶動 5 萬+ 曝光與 400+ 新粉絲；HSP 測驗上線 24 小時內近百人領取；Pieces 測驗改版後每日開始人數翻倍。</span><span data-lang="en">10,000+ followers and 1M+ views within the first month of launch. The 36 Questions tool was claimed by nearly 1,000 users, driving 50K+ impressions and 400+ new followers. The HSP quiz reached nearly 100 users within 24 hours of launch, and the Pieces quiz doubled its daily starts after an update.</span></div>
       </div>
       <div class="case-step">
         <div class="case-step-label"><span data-lang="zh">學到什麼</span><span data-lang="en">What I Learned</span></div>
-        <div class="case-step-text"><span data-lang="zh">驗證了「內容驅動 + 輕量實驗」的做法可以在短時間內帶來真實的受眾成長，也讓我對「AI 輔助工具如何延伸品牌與內容工作、變成互動式產品體驗」產生更大的興趣。</span><span data-lang="en">Validated that a content-led, lightweight-experimentation approach can generate real audience traction quickly — and grew my interest in how AI-assisted tools can extend brand and content work into interactive product experiences.</span></div>
+        <div class="case-step-text"><span data-lang="zh">驗證了「內容驅動 + 輕量實驗」的做法可以在短時間內帶來真實的受眾成長。也讓我從做內容，走向用 AI 親手做產品、用數據迭代：先上線、看數據，再決定要不要放大。</span><span data-lang="en">Validated that a content-led, lightweight-experimentation approach can generate real audience traction quickly. It also moved me from making content to building products hands-on with AI and iterating on data: ship it, read the numbers, then decide whether to scale.</span></div>
+        <div class="case-gallery">
+          <div class="ext-links">
+            <a href="https://itshumanspace.com/Library/" target="_blank" class="ext-link"><span data-lang="zh">網站</span><span data-lang="en">Website</span></a>
+            <a href="https://www.instagram.com/humanspace____" target="_blank" class="ext-link">Instagram</a>
+            <a href="https://amberbeerr.github.io/Portfolio-Editor/" target="_blank" class="ext-link"><span data-lang="zh">編輯作品集</span><span data-lang="en">Editorial Portfolio</span></a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -484,42 +529,6 @@ footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-c
 
 </section>
 
-<!-- 04 AI-assisted & Digital Experiments -->
-<section id="experiments">
-  <div class="section-label"><span data-lang="zh">AI 輔助與數位實驗</span><span data-lang="en">AI-assisted &amp; Digital Experiments</span></div>
-  <p class="exp-intro"><span data-lang="zh">在 Human Space 的實驗過程中，我自主學習並運用 AI 輔助工具，獨立將想法原型化並發布上線。以下是三個自發性的小型實驗，目的不是證明我是 AI 專家，而是展現我對新興工具的好奇心，以及把想法變成使用者可體驗介面的能力。</span><span data-lang="en">As part of the Human Space experiment, I taught myself to use AI-assisted tools to independently prototype and publish ideas. The three self-initiated projects below aren't meant to prove technical expertise — they demonstrate curiosity, self-directed learning, and the ability to turn ideas into simple, user-facing experiences.</span></p>
-  <div class="exp-grid">
-
-    <div class="exp-card">
-      <div class="exp-name"><a href="https://human-space-hms.github.io/36-questions/" target="_blank" class="ext-link"><span data-lang="zh">感情 36 問</span><span data-lang="en">36 Questions</span></a></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">發想</span><span data-lang="en">Idea</span></div><div class="exp-row-text"><span data-lang="zh">參考關係心理學研究，設計 36 道漸進式提問，幫助兩人建立更深的連結。</span><span data-lang="en">A 36-question card deck, inspired by relationship psychology research, designed to build closeness between two people.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">使用者需求</span><span data-lang="en">User Need</span></div><div class="exp-row-text"><span data-lang="zh">人們想要有結構地建立關係連結，卻不知從何開始。</span><span data-lang="en">People want a structured way to build meaningful connection but don't know where to start.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">體驗</span><span data-lang="en">Experience</span></div><div class="exp-row-text"><span data-lang="zh">簡單、手機友善的互動問題卡，可獨自使用或與他人一起進行。</span><span data-lang="en">A simple, mobile-friendly interactive question deck, usable solo or with a partner.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label">AI <span data-lang="zh">輔助</span><span data-lang="en">Assistance</span></div><div class="exp-row-text"><span data-lang="zh">獨立自學使用 AI 輔助開發工具完成，無正式工程背景。</span><span data-lang="en">Independently built using AI-assisted development tools, self-taught with no formal engineering background.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">學到什麼</span><span data-lang="en">What I Learned</span></div><div class="exp-row-text"><span data-lang="zh">一個範疇小、聚焦明確的互動體驗，也能不靠大團隊帶來實際的參與度與成長。</span><span data-lang="en">A small, well-scoped interactive experience can drive meaningful engagement and growth without a large team.</span></div></div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-name"><a href="https://human-space-hms.github.io/HSP/" target="_blank" class="ext-link"><span data-lang="zh">HSP 自我認識測驗</span><span data-lang="en">HSP Quiz</span></a></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">發想</span><span data-lang="en">Idea</span></div><div class="exp-row-text"><span data-lang="zh">參考高敏感特質（Sensory Processing Sensitivity）相關研究設計的自我探索測驗，並非臨床診斷工具。</span><span data-lang="en">An accessible self-assessment inspired by research on sensory processing sensitivity (HSP) — not a clinical diagnostic tool.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">使用者需求</span><span data-lang="en">User Need</span></div><div class="exp-row-text"><span data-lang="zh">對高敏感特質好奇的人，需要一個輕鬆、非臨床的方式認識自己。</span><span data-lang="en">People curious about high-sensitivity traits want an easy, non-clinical way to reflect on their own tendencies.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">體驗</span><span data-lang="en">Experience</span></div><div class="exp-row-text"><span data-lang="zh">將心理學概念轉譯為生活化語言的簡短互動測驗。</span><span data-lang="en">A short interactive quiz that translates psychological concepts into everyday language.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label">AI <span data-lang="zh">輔助</span><span data-lang="en">Assistance</span></div><div class="exp-row-text"><span data-lang="zh">以 AI 輔助工具開發，內容由心理學研究轉譯而成。</span><span data-lang="en">Built with AI-assisted development; content translated from psychology research into accessible copy.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">學到什麼</span><span data-lang="en">What I Learned</span></div><div class="exp-row-text"><span data-lang="zh">再次確認轉譯心理學概念時，精準且謹慎的用字非常重要——並清楚標示這是自我反思工具，而非診斷。</span><span data-lang="en">Reinforced how important careful, accurate framing is when translating psychological concepts for a general audience — and clearly labeling it as self-reflection, not diagnosis.</span></div></div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-name"><a href="https://amberbeerr.github.io/hms-dialogue-generator/" target="_blank" class="ext-link"><span data-lang="zh">對話式短影音生成工具</span><span data-lang="en">Dialogue-to-Video Generator</span></a></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">發想</span><span data-lang="en">Idea</span></div><div class="exp-row-text"><span data-lang="zh">將文字對話腳本更有效率地轉換為短影音內容的工具。</span><span data-lang="en">A tool to turn written dialogue/scripts into short-form video content more efficiently.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">使用者需求</span><span data-lang="en">User Need</span></div><div class="exp-row-text"><span data-lang="zh">手動製作對話式短影音耗時且重複性高。</span><span data-lang="en">Producing dialogue-style short videos manually is slow and repetitive.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">體驗</span><span data-lang="en">Experience</span></div><div class="exp-row-text"><span data-lang="zh">貼上腳本，即可產出結構化的短影音草稿。</span><span data-lang="en">Paste a script in, get a structured short-video draft out.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label">AI <span data-lang="zh">輔助</span><span data-lang="en">Assistance</span></div><div class="exp-row-text"><span data-lang="zh">屬於 AI 輔助的創作流程實驗，而非完整軟體產品。</span><span data-lang="en">An AI-assisted creative workflow experiment, not a full software product.</span></div></div>
-      <div class="exp-row"><div class="exp-row-label"><span data-lang="zh">學到什麼</span><span data-lang="en">What I Learned</span></div><div class="exp-row-text"><span data-lang="zh">實際動手做 AI 輔助流程實驗，讓我更清楚自動化真正能幫上忙的地方，以及仍然需要人的判斷的地方。</span><span data-lang="en">Hands-on experimentation with AI-assisted workflows sharpened my sense of where automation genuinely helps content production — and where human judgment still matters most.</span></div></div>
-    </div>
-
-  </div>
-</section>
-
 <!-- 05 What I Bring -->
 <section id="bring">
   <div class="section-label"><span data-lang="zh">我能帶來的價值</span><span data-lang="en">What I Bring</span></div>
@@ -555,6 +564,25 @@ footer{padding:32px 48px;border-top:1px solid var(--line);display:flex;justify-c
 
       <div class="tier-block">
         <div class="tier-heading"><span data-lang="zh">近期核心經歷</span><span data-lang="en">Recent Core Experience</span></div>
+
+        <div class="timeline-item" id="tl-humanspace">
+          <div class="timeline-year">2026/07–<span data-lang="zh">至今</span><span data-lang="en">Present</span></div>
+          <div class="timeline-content">
+            <div class="timeline-role"><span data-lang="zh">共同創辦人</span><span data-lang="en">Co-Founder</span></div>
+            <div class="timeline-company">Human Space · <span data-lang="zh">心理健康與自我探索品牌</span><span data-lang="en">Mental Wellness &amp; Self-Discovery Brand</span></div>
+            <div class="timeline-desc"><span data-lang="zh">以「大人的童書」為核心的心理學內容與互動產品品牌。以 Claude 輔助開發並上線多款心理學互動測驗與工具，用 GA4 追蹤、依數據迭代；上線一個月 Instagram 粉絲破萬、瀏覽破百萬，感情 36 問近千人領取。</span><span data-lang="en">A psychology content and interactive product brand built around "picture books for grown-ups". Built and shipped a series of psychology quizzes and tools with Claude (AI-assisted development), tracked in GA4 and iterated on the data. Reached 10,000+ Instagram followers and 1M+ views in the first month; 36 Questions was claimed by nearly 1,000 users.</span></div>
+            <div class="timeline-tags"><span class="tag">AI-assisted Building</span><span class="tag">0→1 Product</span><span class="tag">10K+ Followers</span><span class="tag">GA4</span></div>
+            <div class="photo-gallery">
+              <img src="hs-good-life.jpg" alt="Human Space" onclick="openLightbox(this.src)">
+              <img src="hs-nostalgia.jpg" alt="Human Space" onclick="openLightbox(this.src)">
+              <img src="hs-self-compassion.jpg" alt="Human Space" onclick="openLightbox(this.src)">
+            </div>
+            <div class="ext-links">
+              <a href="https://itshumanspace.com/Library/" target="_blank" class="ext-link"><span data-lang="zh">網站</span><span data-lang="en">Website</span></a>
+              <a href="https://www.instagram.com/humanspace____" target="_blank" class="ext-link">Instagram</a>
+            </div>
+          </div>
+        </div>
 
         <div class="timeline-item">
           <div class="timeline-year">2025/05–<span data-lang="zh">至今</span><span data-lang="en">Present</span></div>
